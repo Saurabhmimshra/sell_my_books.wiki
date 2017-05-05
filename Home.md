@@ -1,0 +1,17 @@
+# Welcome to the sell_my_books wiki!
+
+## Project description:-
+Sell My Books is an E-commerce website for books. Where one can sell and buy books and can interact to seller and buyer.
+
+## Problem Solved By Sell My Books:-
+Many students are seeking buyers their old books, notes, study material etc.
+Sell My Books is the platform where they can sell and buy these old study materials.
+It is developed to help the students to interact with their seniors and exchange study materials.
+One can sell and buy the old books of the related subject on this platform.
+
+## Technologies Used:-
+**➢ PHP**
+**➢ HTML , CSS**
+**➢ AJAX**
+**➢ BOOTSTRAP**
+**➢ JAVASCRIPT**
